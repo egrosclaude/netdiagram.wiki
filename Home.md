@@ -35,7 +35,9 @@ A CLI tool for QUICKLY preparing simple network diagrams
 
 ![Test7] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test7.png)
 
+`./netdiagram.pl "R1-S1;S1-H1;S1-H5..H8;S1-H2;(R1/S1/(H1,H2)),(H5//H8)" > test8.png; eom test8.png`
 
+![Test8] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test8.png)
 
 
 
