@@ -13,7 +13,7 @@
 ![Test1b] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test1b.png)
 
 
-* Add some more hosts, decide where to lay them in the layout spec.
+* Add some more hosts, just decide where to lay them in the layout spec.
 
 `./netdiagram.pl "R1-S1;S1-H1;S1-H5..H8;S1-H2;R1/(S1,(H5..H8))/(H1,H2)" > test5.png; eom test5.png`
 
@@ -25,6 +25,11 @@
 
 ![Test6] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test6.png)
 
+
+
+`./netdiagram.pl "R1-S1;S1-H1;S1-H5..H8;S1-H2;R1/(S1/(H1,H2),(H5//H8))" > test7.png; eom test7.png`
+
+![Test7] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test7.png)
 
 
 
