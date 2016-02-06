@@ -1,0 +1,33 @@
+## Examples
+
+* Links from a router to a switch, and from the switch to one host. Then, the router is above the switch, the switch is above the host.
+
+`./netdiagram.pl "R1-S1;S1-H1;R1/S1/H1" > test1.png`
+
+![Test1](https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test1.png)
+
+* Same as before but add a second host to S1:
+
+`./netdiagram.pl "R1-S1;S1-H1;S1-H2;R1/S1/(H1,H2)" > test1b.png`
+
+![Test1b] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test1b.png)
+
+
+* Exercise multiple stacked hosts:
+
+`./netdiagram.pl "S1-H1..H7; S1-R1; R1-S2; S2-H8..H15; ((H1//H7),S1),R1,(S2,(H8//H15))" > test4.png`
+
+![Test4] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test4.png)
+
+
+* A somewhat more complicated example:
+
+`./netdiagram.pl "S1-R1;S1-H1..H3;R1-S3;S3-R2;R2-S2;S2-H4..H5;S3-H6..H8;(H1/H2/H3),S1,R1,(S3/(H6..H8)),R2,S2,(H4/H5)" > test2.png`
+
+![Test2] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test2.png)
+
+* Easily transpose the diagram! Just replace "," for "/" and viceversa in the layout spec:
+
+`./netdiagram.pl "S1-R1;S1-H1..H3;R1-S3;S3-R2;R2-S2;S2-H4..H5;S3-H6..H8;(H1,H2,H3)/S1/R1/(S3,(H6..H8))/R2/S2/(H4,H5)" > test3.png`
+
+![Test3] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test3.png)
