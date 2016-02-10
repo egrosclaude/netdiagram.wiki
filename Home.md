@@ -15,6 +15,17 @@ A CLI tool for QUICKLY preparing simple network diagrams
  * Nodes A to D located side to side are written A,B,C,D or A..D.
  * Nodes A to D located on a stack are written A/B/C/D or A//D.
 
+## Status
+
+Experimental and untidier than The Rancho Of The Cambicha. Several TODOs envisioned. Among them:
+
+* Implement several rendering strategies (SVG, Libre Office Draw, TikZ)
+* Ability to define blocks e.g. "R1-S1, S1-H1..H3; B1:(R1,S1); B2:(H1..H3); B1/B2"
+* More icons
+* Choose between several iconsets
+* Enhance input style (two arguments are possibly more comfortable)
+* GUI module
+
 ## Examples
 
 * Links from a router to a switch, and from the switch to one host. Then, the router is above the switch, the switch is above the host.
