@@ -6,7 +6,7 @@ A CLI tool for QUICKLY preparing simple network diagrams
 
 You write this:
 
-`./netdiagram.pl "S1-H1..H3; S1-R1; R1-S2; S2-H1..H3; R1/(S1,S2)/(H1..H3)" `
+`S1-H1..H3;   S1-R1;   R1-S2;   S2-H1..H3;  R1/(S1,S2)/(H1..H3)`
 
 And you get this:
 
