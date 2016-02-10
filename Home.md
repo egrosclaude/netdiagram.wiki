@@ -15,17 +15,26 @@ A CLI tool for QUICKLY preparing simple network diagrams
  * Nodes A to D located side to side are written A,B,C,D or A..D.
  * Nodes A to D located on a stack are written A/B/C/D or A//D.
 
-## Status
+## Rationale
+
+I'm a lazy Computer Networks teacher with OCD. I'm sick of preparing hundreds of topology diagrams for examples, exams, etc. and then spending hours aligning and distributing my icons. No diagramming tool has ever shortened this task. I wanted a quick way to declare the general structure of my diagram, and then let the tool figure about centering, etc. 
+ 
+How do you write down the structure or layout of a network diagram, or more generally, of any [bidimensional] document? I thought of two composition operations: stack and array. You stack things that go one above the other, you put side to side other things. That's it. With these two primitives you should be able to linearize the document structure. The trick is, you need to write this structure as a tree.
+
+Some day I hope to have the time to take away the layout module to be able to declare bidimensional diagrams for anything, namely text documents, web pages... 
+
+
+## Status and TODO
 
 Experimental and untidier than The Rancho Of The Cambicha. Several TODOs envisioned. Among them:
 
-* Implement several rendering strategies (SVG, Libre Office Draw, TikZ)
+* Implement other rendering strategies (SVG, Libre Office Draw, TikZ)
 * Ability to define blocks e.g. "R1-S1, S1-H1..H3; B1:(R1,S1); B2:(H1..H3); B1/B2"
 * More icons
 * Choose between several iconsets
 * Enhance input style (two arguments are possibly more comfortable)
 * GUI module
-* Streamline crazy code
+* Streamline crazy code. Take layout module apart.
 
 ## Examples
 
