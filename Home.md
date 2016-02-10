@@ -25,7 +25,7 @@ The trick is, you need to write this structure as a tree. My script knows the gr
 
 ![AST](https://raw.githubusercontent.com/egrosclaude/netdiagram/master/ast.png)
 
-Leaves of the abstract syntax tree are the blocks to be rendered, interior nodes are the (stack or array) operations. Note that this tree has nothing to do with how the topology nodes are connected, but how the layout blocks are to be visually organized.
+Leaves of the abstract syntax tree are the blocks to be rendered, interior nodes are the (stack or array) operations. Note that this tree has nothing to do with how the nodes in the topology are connected, but how the layout blocks are to be visually organized.
 
 
 Every block has an associated graphic shape which has its own known width and height. The algorithm to calculate the bounding box for every subtree proceeds bottom-up from the leaves. If I am a stack operation, my height is equal to the sum of my childrens' heights, and my width is equal to the max of my width and those of my childrens'. If I am an array operation, my width is equal to the sum of my childrens' widths, and my height is equal to the max of my height and those of my childrens'.  
