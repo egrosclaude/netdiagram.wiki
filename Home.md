@@ -2,26 +2,14 @@
 
 A CLI tool for QUICKLY preparing simple network diagrams
 
-## Language
-
-* The script takes an argument string declaring the links between nodes and the desired location in your diagram.
-* Node names are Letter+Numbers. R for router, S for switch, H for host.
-* Links are declared with a dash. R1-S1 means router 1 is connected to switch 1.
-* Links from a node to several hosts can be shortened by ellipsis like S1-H1..H4.
-* Topology is a sequence of links separated by semicolon.
-* Last component in argument is the diagram layout.
- * Nodes A above B are written A/B.
- * Nodes A and B, side to side, are written A,B.
- * Nodes A to D located side to side are written A,B,C,D or A..D.
- * Nodes A to D located on a stack are written A/B/C/D or A//D.
-
 ## Rationale
 
 I'm a lazy Computer Networks teacher with OCD. I'm sick of preparing hundreds of topology diagrams for examples, exams, etc. and then spending hours aligning and distributing my icons. No diagramming tool has ever shortened this task. I wanted a quick way to declare the general structure of my diagram, and then let the tool figure about centering, etc. 
  
-How do you write down the structure or layout of a network diagram, or more generally, of any [bidimensional] document? I thought of two composition operations: stack and array. You stack things that go one above the other, the remaining things go side by side. That's it. With these two primitives you should be able to linearize the document structure. The trick is, you need to write this structure as a tree. My script knows the grammar to the linear expressions, then works out the [abstract syntax] tree. 
 
 ## Algorithm
+
+How do you write down the structure or layout of a network diagram, or more generally, of any [bidimensional] document? I thought of two composition operations: stack and array. You stack things that go one above the other, the remaining things go side by side. That's it. With these two primitives you should be able to linearize the document structure. The trick is, you need to write this structure as a tree. My script knows the grammar to the linear expressions, then works out the [abstract syntax] tree. 
 
 Leaves of the abstract syntax tree are the blocks to be rendered, interior nodes are the (stack or array) operations. Every block has an associated graphic shape which has its own known width and height. The algorithm to calculate the bounding box for every subtree proceeds bottom-up from the leaves. If I am a stack operation, my height is equal to the sum of my childrens' heights, and my width is equal to the max of my width and those of my childrens'. If I am an array operation, my width is equal to the sum of my childrens' widths, and my height is equal to the max of my height and those of my childrens'.  
 
@@ -39,6 +27,19 @@ Experimental and untidier than The Rancho Of The Cambicha. Several TODOs envisio
 * Enhance input style (two arguments are possibly more comfortable)
 * GUI module
 * Streamline crazy code. Take layout module apart.
+
+## Language
+
+* The script takes an argument string declaring the links between nodes and the desired location in your diagram.
+* Node names are Letter+Numbers. R for router, S for switch, H for host.
+* Links are declared with a dash. R1-S1 means router 1 is connected to switch 1.
+* Links from a node to several hosts can be shortened by ellipsis like S1-H1..H4.
+* Topology is a sequence of links separated by semicolon.
+* Last component in argument is the diagram layout.
+ * Nodes A above B are written A/B.
+ * Nodes A and B, side to side, are written A,B.
+ * Nodes A to D located side to side are written A,B,C,D or A..D.
+ * Nodes A to D located on a stack are written A/B/C/D or A//D.
 
 ## Examples
 
