@@ -31,9 +31,9 @@ Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisione
 
 * Implement other rendering strategies (SVG, Libre Office Draw, TikZ)
 * Ability to define blocks e.g. "R1-S1, S1-H1..H3; B1:(R1,S1); B2:(H1..H3); B1/B2"
-* More icons
+* More icons. Moar!
 * Choose between several iconsets
-* Enhance input style (two arguments are possibly more comfortable)
+* Enhance input style (more arguments, or a text file, are possibly more comfortable)
 * GUI module
 * Streamline crazy code. Take layout module apart.
 
