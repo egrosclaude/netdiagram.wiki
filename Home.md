@@ -9,12 +9,11 @@ I'm a lazy Computer Networks teacher with OCD. I'm sick of preparing hundreds of
 
 ## Algorithm
 
-How do you write down the structure or layout of a network diagram, or more generally, of any [bidimensional] document? I thought of two composition operations: stack and array. You stack things that go one above the other, the remaining things go side by side. That's it. With these two primitives you should be able to linearize the document structure. The trick is, you need to write this structure as a tree. My script knows the grammar to the linear expressions, then works out the [abstract syntax] tree. 
+How do you write down, in the most concise possible way, the structure or layout of a network diagram? Or, more generally, of any [bidimensional] document? I thought of two composition operations: stack and array. You stack things that go one above the other, the remaining things go side by side. That's it. You use stack and array as operators. With these two primitives you should be able to linearize the document structure. 
+
+The trick is, you need to write this structure as a tree. My script knows the grammar to the linear expressions, then works out the [abstract syntax] tree. 
 
 Leaves of the abstract syntax tree are the blocks to be rendered, interior nodes are the (stack or array) operations. Every block has an associated graphic shape which has its own known width and height. The algorithm to calculate the bounding box for every subtree proceeds bottom-up from the leaves. If I am a stack operation, my height is equal to the sum of my childrens' heights, and my width is equal to the max of my width and those of my childrens'. If I am an array operation, my width is equal to the sum of my childrens' widths, and my height is equal to the max of my height and those of my childrens'.  
-
-Some day I hope to have the time to take away the layout module to be able to declare bidimensional diagrams for anything, namely text documents, web pages... 
-
 
 ## Status and TODO
 
@@ -27,6 +26,9 @@ Experimental and untidier than The Rancho Of The Cambicha. Several TODOs envisio
 * Enhance input style (two arguments are possibly more comfortable)
 * GUI module
 * Streamline crazy code. Take layout module apart.
+
+Some day I hope to take away the layout module and thus being able to declare bidimensional diagrams for anything, namely text documents, web pages... 
+
 
 ## Language
 
