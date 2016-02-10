@@ -25,6 +25,7 @@ Experimental and untidier than The Rancho Of The Cambicha. Several TODOs envisio
 * Choose between several iconsets
 * Enhance input style (two arguments are possibly more comfortable)
 * GUI module
+* Streamline crazy code
 
 ## Examples
 
