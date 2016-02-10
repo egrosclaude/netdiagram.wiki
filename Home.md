@@ -30,21 +30,6 @@ Leaves of the abstract syntax tree are the blocks to be rendered, interior nodes
 
 Every leaf block has an associated graphic shape which has its own known width and height. The algorithm to calculate the bounding box for every other subtree proceeds bottom-up from the leaves. If I am a stack operation, my height is equal to the sum of my childrens' heights, and my width is equal to the max of my width and those of my childrens'. If I am an array operation, my width is equal to the sum of my childrens' widths, and my height is equal to the max of my height and those of my childrens'.  
 
-## Status and TODO
-
-Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisioned. Among them:
-
-* Implement other rendering strategies (SVG, Libre Office Draw, TikZ)
-* Ability to define blocks e.g. "R1-S1, S1-H1..H3; B1:(R1,S1); B2:(H1..H3); B1/B2"
-* More icons. Moar!
-* Choose between several iconsets
-* Enhance input style (more arguments, or a text file, are possibly more comfortable)
-* GUI module
-* Streamline crazy code. Take layout module apart.
-
-Some day I hope to take away the layout module and thus being able to declare bidimensional diagrams for anything, namely text documents, web pages... 
-
-
 ## Language
 
 * The script takes an argument string declaring the links between nodes and the desired location in your diagram.
@@ -116,3 +101,26 @@ Some day I hope to take away the layout module and thus being able to declare bi
 `./netdiagram.pl "S1-R1;S1-H1..H3;R1-S3;S3-R2;R2-S2;S2-H4..H5;S3-H6..H8;(H1,H2,H3)/S1/R1/(S3,(H6..H8))/R2/S2/(H4,H5)" > test3.png`
 
 ![Test3] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test3.png)
+
+
+## Status and TODO
+
+Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisioned. Among them:
+
+* Implement other rendering strategies (SVG, Libre Office Draw, TikZ)
+* Ability to define blocks e.g. "R1-S1, S1-H1..H3; B1:(R1,S1); B2:(H1..H3); B1/B2"
+* More icons. Moar!
+* Choose between several iconsets
+* Enhance input style (more arguments, or a text file, are possibly more comfortable)
+* GUI module
+* Streamline crazy code. Take layout module apart.
+
+Some day I hope to take away the layout module and thus being able to declare bidimensional diagrams for anything, namely text documents, web pages... 
+
+## Try it
+
+* Perl needed
+* `sudo apt-get install libgd-perl`
+* `sudo cpan Marpa::R2 GD::Simple`
+* `git clone https://github.com/egrosclaude/netdiagram`
+* `cd netdiagram; ./netdiagram.pl "R1-S1; R1/S1" > a.png` then visualize a.png
