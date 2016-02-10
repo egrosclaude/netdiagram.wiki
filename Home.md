@@ -17,7 +17,7 @@ Leaves of the abstract syntax tree are the blocks to be rendered, interior nodes
 
 ## Status and TODO
 
-Experimental and untidier than The Rancho Of The Cambicha. Several TODOs envisioned. Among them:
+Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisioned. Among them:
 
 * Implement other rendering strategies (SVG, Libre Office Draw, TikZ)
 * Ability to define blocks e.g. "R1-S1, S1-H1..H3; B1:(R1,S1); B2:(H1..H3); B1/B2"
