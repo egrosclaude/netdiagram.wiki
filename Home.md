@@ -113,6 +113,8 @@ Once the bounding boxes are calculated, the tree is drawn in a top-down fashion.
 
 `./netdiagram.pl "R1-S1;S1-H1..H3; R2-S2;R2-S3;S2-H4..H6;S2-S3;S3-H6; (R1/S1/(H1..H3)),(R2/(S2,S3)/(H4..H6))" > test11.png`
 
+![Test11] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test11.png)
+
 ## Status and TODO
 
 Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisioned. Among them:
