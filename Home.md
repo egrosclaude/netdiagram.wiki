@@ -37,7 +37,7 @@ Once the bounding boxes are calculated, the tree is drawn in a top-down fashion.
 
 ## Language
 
-* The script takes an argument string declaring the links between nodes and the desired location in your diagram.
+* The script takes an argument string declaring the links between the nodes and their desired location in your diagram.
 * Node names are Letter+Numbers. R for router, S for switch, H for host.
 * Links are declared with a dash. R1-S1 means router 1 is connected to switch 1.
 * Links from a node to several hosts can be shortened by ellipsis like S1-H1..H4.
@@ -113,14 +113,13 @@ Once the bounding boxes are calculated, the tree is drawn in a top-down fashion.
 Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisioned. Among them:
 
 * Implement other rendering strategies (SVG, Libre Office Draw, TikZ)
-* Ability to define blocks e.g. "R1-S1, S1-H1..H3; B1:(R1,S1); B2:(H1..H3); B1/B2"
+* Ability to name and reference blocks e.g. "R1-S1, S1-H1..H3; B1:(R1,S1); B2:(H1..H3); B1/B2"
 * More icons. Moar!
 * Choose between several iconsets
 * Enhance input style (more arguments, or a text file, are possibly more comfortable)
 * GUI module
-* Streamline crazy code. Take layout module apart.
-
-Some day I hope to take away the layout module and thus being able to declare bidimensional diagrams for anything, namely text documents, web pages... 
+* Streamline crazy code. 
+* Take layout module apart, thus being able to declare bidimensional diagram templates for anything, namely text documents, web pages... 
 
 ## Try it
 
