@@ -19,9 +19,9 @@ I'm a lazy Computer Networks teacher with OCD. I'm sick of preparing hundreds of
 
 ## Algorithm
 
-How do you write down, in the most concise possible way, the structure or layout of a network diagram? Or, more generally, of any [bidimensional] document? I thought of two composition operations: stack and array. You stack things that go one above the other, the remaining things go side by side. That's it. You use stack and array as operators. With these two primitives you should be able to linearize the document structure. 
+How do you write down, in the most concise possible way, the structure or layout of a network diagram? Or, more generally, of any [bidimensional] document? I thought of two composition operations: stack and array. You stack things that go one above the other, other things go side by side. That's it. You use stack and array as operators. With these two primitives you should be able to linearize the document structure. 
 
-The tricky part is, you still need to treat this structure as a tree. My script knows the grammar to the linear expressions. The script analyzes your expression, then works out the [abstract syntax] tree. For instance, the example `R1/(S1,S2)/(H1..H3)` in the Abstract gives this:
+The tricky part is, you still need to treat this structure as a tree. My script knows the grammar to the linear expressions. The script analyzes your expression, then works out the [abstract syntax] tree. For instance, the example `R1/(S1,S2)/(H1..H3)` above gives this:
 
 ![AST](https://raw.githubusercontent.com/egrosclaude/netdiagram/master/ast.png)
 
