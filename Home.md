@@ -28,7 +28,7 @@ The tricky part is, you still need to treat this structure as a tree. My script 
 Leaves of the abstract syntax tree are the blocks to be rendered, interior nodes are the (stack or array) operations. Note that this tree has nothing to do with how the nodes in the topology are connected, but rather with how the layout blocks are to be visually organized. I could be diagramming just anything, with blocks of arbitrary content. 
 
 
-Every leaf block has an associated graphic shape which has its own, known, width and height. The algorithm to calculate the bounding box for every other subtree proceeds bottom-up from the leaves. If I am a stack operation, my height is equal to the sum of my childrens' heights, and my width is equal to the max of my width and those of my childrens'. If I am an array operation, my width is equal to the sum of my childrens' widths, and my height is equal to the max of my height and those of my childrens'. So the example yields the treemap-like structure:
+Every leaf block has an associated graphic shape which has its own, known, width and height. The algorithm to calculate the bounding box for every other subtree proceeds bottom-up from the leaves. If I am a stack operation, my height is equal to the sum of my childrens' heights, and my width is equal to the max of my childrens' widths. If I am an array operation, my width is equal to the sum of my childrens' widths, and my height is equal to the max of my childrens' heights. So the example yields the treemap-like structure:
 
 ![ditaa](https://raw.githubusercontent.com/egrosclaude/netdiagram/master/ditaa.png)
 
