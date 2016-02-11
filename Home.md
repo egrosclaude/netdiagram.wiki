@@ -118,7 +118,9 @@ Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisione
 * Choose between several iconsets
 * Enhance input style (more arguments, or a text file, are possibly more comfortable)
 * GUI module
-* Streamline crazy code. 
+* Parameterize font, size, colors, etc.
+* Streamline crazy code
+* Include a VOID block for extra layout control
 * Take layout module apart, thus being able to declare bidimensional diagram templates for anything, namely text documents, web pages... 
 
 ## Try it
