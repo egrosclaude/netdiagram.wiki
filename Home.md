@@ -19,7 +19,7 @@ I'm a lazy Computer Networks teacher with OCD. I'm sick of preparing hundreds of
 
 ## Algorithm
 
-How do you write down, in the most concise possible way, the structure or layout of a network diagram? Or, more generally, of any [bidimensional] document? 
+How do you write down, in the most concise possible way, the structure or layout of a network diagram? Or, more generally, of any [bidimensional] document? I mean, WYSIWYG programs are fine but sometimes you can say what you want quickier than you can draw it.
 
 I thought of two composition operations: stack and array. You stack things that go one above the other, other things go side by side. That's it. You use stack and array as operators. With these two primitives you should be able to linearize the document structure. Just assign a couple of symbols (I chose '/' for stack and ',' for array) and allow parentheses. The example diagram above can be viewed as a three-layered stack, where I have one element at the top, an array of two at the middle, and an array of three at the bottom. So I write `R1/(S1,S2)/(H1..H3)` to unambiguosly describe my layout.
 
