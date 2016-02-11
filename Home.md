@@ -128,5 +128,5 @@ Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisione
 * Perl needed
 * `sudo apt-get install libgd-perl`
 * `sudo cpan Marpa::R2 GD::Simple`
-* `git clone https://github.com/egrosclaude/netdiagram`. Or, download https://github.com/egrosclaude/netdiagram/archive/master.zip
-* `cd netdiagram; ./netdiagram.pl "R1-S1; R1/S1" > a.png` then visualize a.png
+* `git clone https://github.com/egrosclaude/netdiagram; cd netdiagram; ./netdiagram.pl "R1-S1; R1/S1" > a.png` then visualize a.png
+* Or, download https://github.com/egrosclaude/netdiagram/archive/master.zip 
