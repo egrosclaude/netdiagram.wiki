@@ -16,10 +16,10 @@ And you get this:
 
 I'm a lazy Computer Networks teacher with OCD. I'm sick of preparing hundreds of topology diagrams for examples, exams, etc. and then spending hours aligning and distributing my icons. No diagramming tool has ever shortened this task. I wanted a quick way to declare the general structure of my diagram, and then let the tool figure about centering, etc. 
  
+WYSIWYG programs are fine; but sometimes you can **say** what you want faster than you can **draw** it. You  decided for a topology and you have the mental image of how your network diagram should look. How would you **write down**, in the most concise possible way, **the visual structure or layout** of your diagram? Or, more generally, of any [bidimensional] document? 
+
 
 ## Algorithm
-
-WYSIWYG programs are fine; but sometimes you can **say** what you want faster than you can **draw** it. You  decided for a topology and you have the mental image of how your network diagram should look. How would you **write down**, in the most concise possible way, **the visual structure or layout** of your diagram? Or, more generally, of any [bidimensional] document? 
 
 I thought of two composition operations: stack and array. You stack things that go one above the other, other things go side by side. That's it. You use stack and array as operators. With these two primitives you should be able to linearize the document structure. Just assign a couple of symbols (I chose '/' for stack and ',' for array) and allow parentheses. The example diagram above can be viewed as a three-layered stack, where I have one element at the top, an array of two at the middle, and an array of three at the bottom. So I can write `R1/(S1,S2)/(H1..H3)` to unambiguosly describe my layout.
 
