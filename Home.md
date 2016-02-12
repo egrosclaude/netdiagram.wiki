@@ -140,5 +140,6 @@ Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisione
 
 ## Credits
 * The stack/array approach may have been loosely inspired by Glade's interface (https://glade.gnome.org) 
-* Network equipment icons com from VRT's extension for Libre Office (http://extensions.libreoffice.org/extension-center/vrt-network-equipment/releases/1.2.0)
+* Network equipment icons come from VRT's extension for Libre Office (http://extensions.libreoffice.org/extension-center/vrt-network-equipment/releases/1.2.0)
 * I am deeply indebted to Jeffrey Kegler for his Marpa Perl module for parsing and AST generation (http://search.cpan.org/~jkegl/Marpa-R2-3.000000/pod/Marpa_R2.pod)
+* I was made aware of Marpa by the fine folks at Perl Monks (http://www.perlmonks.org/?node_id=1151415)
