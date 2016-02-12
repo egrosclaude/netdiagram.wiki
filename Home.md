@@ -4,8 +4,6 @@ A CLI tool for QUICKLY preparing simple network diagrams
 
 ## Abstract
 
-WYSIWYG programs are fine; but sometimes you can **say** what you want faster than you can **draw** it. 
-
 You write this:
 
 `S1-H1..H3;   S1-R1;   R1-S2;   S2-H1..H3;  R1/(S1,S2)/(H1..H3)`
@@ -15,6 +13,8 @@ You get this:
 ![Test0] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test0.png)
 
 ## Rationale
+
+WYSIWYG programs are fine; but sometimes you can **say** what you want faster than you can **draw** it. 
 
 I'm a lazy Computer Networks teacher with OCD. I'm sick of preparing hundreds of topology diagrams for examples, exams, etc. and then spending hours aligning and distributing my icons. No diagramming tool has ever shortened this task. I was looking for a quick way to **declare** the general structure of my diagram, and then let the tool figure about centering, etc. 
  
