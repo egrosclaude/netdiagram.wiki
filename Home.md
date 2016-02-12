@@ -139,6 +139,6 @@ Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisione
 * Or, download https://github.com/egrosclaude/netdiagram/archive/master.zip 
 
 ## Credits
-* The stack/array approach may be loosely inspired by Glade's interface (https://glade.gnome.org) 
+* The stack/array approach may have been loosely inspired by Glade's interface (https://glade.gnome.org) 
 * Network equipment icons com from VRT's extension for Libre Office (http://extensions.libreoffice.org/extension-center/vrt-network-equipment/releases/1.2.0)
 * I am deeply indebted to Jeffrey Kegler for his Marpa Perl module for parsing and AST generation (http://search.cpan.org/~jkegl/Marpa-R2-3.000000/pod/Marpa_R2.pod)
