@@ -19,15 +19,15 @@ I'm a lazy Computer Networks teacher with OCD. I'm sick of preparing hundreds of
 
 ## Algorithm
 
-How do you write down, in the most concise possible way, the structure or layout of a network diagram? Or, more generally, of any [bidimensional] document? I mean, WYSIWYG programs are fine but sometimes you can say what you want quickier than you can draw it.
+WYSIWYG programs are fine; but sometimes you can **say** what you want faster than you can **draw** it. You have the mental image of your diagram. How would you write down, in the most concise possible way, the structure or layout of a network diagram? Or, more generally, of any [bidimensional] document? 
 
-I thought of two composition operations: stack and array. You stack things that go one above the other, other things go side by side. That's it. You use stack and array as operators. With these two primitives you should be able to linearize the document structure. Just assign a couple of symbols (I chose '/' for stack and ',' for array) and allow parentheses. The example diagram above can be viewed as a three-layered stack, where I have one element at the top, an array of two at the middle, and an array of three at the bottom. So I write `R1/(S1,S2)/(H1..H3)` to unambiguosly describe my layout.
+I thought of two composition operations: stack and array. You stack things that go one above the other, other things go side by side. That's it. You use stack and array as operators. With these two primitives you should be able to linearize the document structure. Just assign a couple of symbols (I chose '/' for stack and ',' for array) and allow parentheses. The example diagram above can be viewed as a three-layered stack, where I have one element at the top, an array of two at the middle, and an array of three at the bottom. So I can write `R1/(S1,S2)/(H1..H3)` to unambiguosly describe my layout.
 
 The tricky part is, you still need to treat this structure as a tree. My script knows the grammar to the linear expressions. The script analyzes your expression, then works out the [abstract syntax] tree. For instance, the example `R1/(S1,S2)/(H1..H3)` above means this:
 
 ![AST](https://raw.githubusercontent.com/egrosclaude/netdiagram/master/ast.png)
 
-Leaves of the abstract syntax tree are the blocks to be rendered, interior nodes are the (stack or array) operations. Note that this tree has nothing to do with how the nodes in the topology are connected, but rather with how the layout blocks are to be visually organized. I could be diagramming just anything, with blocks of arbitrary content. 
+Leaves of the abstract syntax tree are the blocks to be rendered, interior nodes are the (stack or array) operations. **Note that this tree has nothing to do with how the nodes in the topology are connected, but rather with how the layout blocks are to be visually organized.** I could be diagramming just anything, with blocks of arbitrary content. 
 
 
 Every leaf block has an associated graphic shape which has its own, known, width and height. The algorithm to calculate the bounding box for every other subtree proceeds bottom-up from the leaves. If I am a stack operation, my height is equal to the sum of my childrens' heights, and my width is equal to the max of my childrens' widths. If I am an array operation, my width is equal to the sum of my childrens' widths, and my height is equal to the max of my childrens' heights. So the example yields the treemap-like structure:
