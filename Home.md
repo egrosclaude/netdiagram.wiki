@@ -119,15 +119,15 @@ Once the bounding boxes are calculated, the tree is drawn in a top-down fashion.
 
 Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisioned. Among them:
 
+* Streamline crazy code
 * Implement other rendering strategies (SVG, Libre Office Draw, TikZ)
 * Ability to name and reference blocks e.g. "R1-S1, S1-H1..H3; B1:(R1,S1); B2:(H1..H3); B1/B2"
+* Enhance input style (options, or a text file, are possibly more comfortable)
 * More icons. Moar!
 * Choose between several iconsets
-* Enhance input style (more arguments, or a text file, are possibly more comfortable)
 * GUI module
 * Parameterize font, size, colors, etc.
-* Streamline crazy code
-* Include a VOID block for extra layout control
+* Perhaps include a VOID block for extra layout control
 * Take layout module apart, thus being able to declare bidimensional diagram templates for anything, namely text documents, web pages... 
 
 ## Try it
