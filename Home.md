@@ -18,7 +18,7 @@ WYSIWYG programs are fine; but sometimes you can **say** what you want faster th
 
 I'm a lazy Computer Networks teacher with OCD. I'm sick of preparing hundreds of topology diagrams for examples, exams, etc. and then spending hours aligning and distributing my icons. No diagramming tool has ever shortened this task. I was looking for a quick way to **declare** the general structure of my diagram, and then let the tool figure about centering, etc. 
  
-You  decided for a topology and you have the mental image of how your network diagram should look. How would you **write down**, in the most concise possible way, **the visual structure or layout** of your diagram? Or, more generally, of any [bidimensional] document? 
+You have decided on a topology and you have the mental image of how your network diagram should look. How would you **write down**, in the most concise possible way, **the visual structure or layout** of your diagram? Or, more generally, of any [bidimensional] document? 
 
 
 ## Algorithm
