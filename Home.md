@@ -137,3 +137,7 @@ Experimental and untidier than The Rancho Of The Cambicha. Lotsa TODOs envisione
 * `sudo cpan Marpa::R2 GD::Simple Tree::Simple`
 * `git clone https://github.com/egrosclaude/netdiagram; cd netdiagram; ./netdiagram.pl "R1-S1; R1/S1" > a.png` then visualize a.png
 * Or, download https://github.com/egrosclaude/netdiagram/archive/master.zip 
+
+## Credits
+* Network equipment icons com from VRT's extension for Libre Office (http://extensions.libreoffice.org/extension-center/vrt-network-equipment/releases/1.2.0)
+* I am deeply indebted to Jeffrey Kegler for his Marpa Perl module for parsing and AST generation (http://search.cpan.org/~jkegl/Marpa-R2-3.000000/pod/Marpa_R2.pod)
