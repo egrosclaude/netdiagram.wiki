@@ -1,5 +1,3 @@
-## Some examples
-
 
 * Links from a router to a switch, and from the switch to one host. Then, the router is above the switch, the switch is above the host.
 
