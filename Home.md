@@ -21,7 +21,7 @@ WYSIWYG programs are fine; but sometimes you can **say** what you want faster th
 
 ## Algorithm
 
-I thought of two composition operations: stack and array. You stack things that go one above the other, other things go side by side. That's it. You use stack and array as operators. With these two primitives you should be able to linearize the document structure. Just assign a couple of symbols (I chose '/' for stack and ',' for array) and allow parentheses. The example diagram above can be viewed as a three-layered stack, where I have one element at the top, an array of two at the middle, and an array of three at the bottom. So I can write `R1/(S1,S2)/(H1..H3)` to unambiguosly describe my layout.
+I thought of two composition operations: stack and array. You stack things that go one above the other, other things go side by side. That's it. You use stack and array as operators. With these two primitives you should be able to linearize the document structure. Just assign a couple of symbols (I chose '/' for stack and ',' for array) and allow parentheses. The example diagram above can be viewed as a three-layered stack, where I have one element at the top, an array of two at the middle, and an array of three at the bottom. So I can write `R1/(S1,S2)/(H1..H3)` to unambiguously describe my layout. 
 
 The tricky part is, you still need to treat this structure as a tree. My script knows the grammar to the linear expressions. The script analyzes your expression, then works out the [abstract syntax] tree. For instance, the example `R1/(S1,S2)/(H1..H3)` above means this:
 
