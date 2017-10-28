@@ -10,7 +10,7 @@ You write this:
 
 You get this:
 
-![Test0] (https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test0.png)
+![test0](https://raw.githubusercontent.com/egrosclaude/netdiagram/master/test0.png)
 
 ## Rationale
 
