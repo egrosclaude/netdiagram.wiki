@@ -16,7 +16,7 @@ obtengo exactamente esto:
 
 Los programas WYSIWYG son muy útiles, pero a veces **decir** lo que uno quiere es más rápido que **dibujarlo**.
 
-Yo soy docente de Redes de Computadoras, y soy obsesivo. Preparo cientos de diagramas de topologías de redes para ejemplos, exámenes, etc., y después me paso horas alineando y distribuyendo uniformemente los íconos de los diagramas. Nunca he encontrado una herramienta de diagramación que aliviara esta tarea. Siempre quise contar con una manera rápida de **declarar** la estructura general del diagrama, y dejar que la herramienta se hiciera cargo de centrar, alinear, etc. 
+Yo soy docente de Redes de Computadoras, y soy obsesivo. Preparo cientos de diagramas de topologías de redes para ejemplos, exámenes, etc., y después me paso **horas** alineando y distribuyendo uniformemente los íconos de cada diagrama. Nunca he encontrado una herramienta de diagramación que aliviara esta tarea. Siempre quise contar con una manera rápida de **declarar** la estructura general del diagrama, y dejar que la herramienta se hiciera cargo de centrar, alinear, etc. 
  
 Cuando uno ya tiene decidido cuál es la topología, y tiene la imagen mental de cómo debe verse el diagrama: ¿cómo **escribir** de la manera más concisa posible la **estructura visual** del diagrama? O, con más generalidad, ¿cómo describir la estructura de cualquier documento bidimensional?
 
