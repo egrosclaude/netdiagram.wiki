@@ -46,10 +46,10 @@ Una vez computados todos los contenedores para los nodos internos, se dibuja el 
 * Los enlaces desde un nodo a varios otros nodos pueden abreviarse con elipsis como S1-H1..H4.
 * La topología completa es una secuencia de enlaces separados por punto y coma.
 * El último componente en el argumento del script es la estructura del diagrama.
- * Nodo A encima de B se escribe A/B.
- * Nodos A y B, lado a lado, se escribe A,B.
- * Nodos A hasta D, ubicados lado a lado, se escribe A,B,C,D o A..D.
- * Nodos A hasta D, apilados, se escribe A/B/C/D o A//D.
+  * Nodo A encima de B se escribe A/B.
+  * Nodos A y B, lado a lado, se escribe A,B.
+  * Nodos A hasta D, ubicados lado a lado, se escribe A,B,C,D o A..D.
+  * Nodos A hasta D, apilados, se escribe A/B/C/D o A//D.
 
 ## Ejemplos
 
